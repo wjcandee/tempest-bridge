@@ -1,7 +1,7 @@
 {
   "station_id": 221786,
   "source": "WeatherFlow Tempest",
-  "updated_at": "2026-12-01T10:58:07.690Z",
+  "updated_at": "2026-12-02T10:58:09.630Z",
   "history": [
     {
       "date": "2026-09-20",
@@ -650,6 +650,15 @@
       "high_low_mean_f": 51,
       "hdd65_high_low": 14,
       "hdd65_actual_avg": 13.1
+    },
+    {
+      "date": "2026-12-01",
+      "high_f": 48.7,
+      "low_f": 38.3,
+      "actual_avg_f": 44.2,
+      "high_low_mean_f": 43.5,
+      "hdd65_high_low": 21.5,
+      "hdd65_actual_avg": 20.8
     }
   ]
 }
